@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    strings.xml - String resources for the Student Profile application
+
+    This file contains all text strings used in the app to:
+    - Support internationalization (i18n)
+    - Make text updates easier
+    - Follow Android best practices
+    - Avoid hardcoding strings in layouts
+-->
+<resources>
+    <!-- Application name -->
+    <string name="app_name">Student Profile</string>
+
+    <!-- Student Information -->
+    <string name="student_name">G Vamsi Krishna</string>
+    <string name="student_roll_number">A23126552206</string>
+    <string name="student_course">Computer Science Engineering (Artificial Intelligence and Machine leaning)</string>
+    <string name="student_email">vamsi@gmail.com</string>
+
+    <!-- Labels for UI elements -->
+    <string name="label_name">Name</string>
+    <string name="label_roll_number">Roll Number</string>
+    <string name="label_course">Course</string>
+    <string name="label_email">Email Address</string>
+
+    <!-- Button text -->
+    <string name="button_show_details">Show Details</string>
+
+    <!-- Content descriptions for accessibility -->
+    <string name="profile_image_description">Student profile picture</string>
+</resources>

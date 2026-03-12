@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Aesthetic Palette (Soft Pastels & Deep Tones) -->
+    <color name="primary_accent">#6D5D6E</color>
+    <color name="secondary_accent">#4F4557</color>
+
+    <!-- Background - Soft Warm White/Cream -->
+    <color name="background_color">#F4EEE0</color>
+
+    <!-- Text - Deep Charcoal/Plum for readability -->
+    <color name="text_color">#393646</color>
+
+    <!-- Label - Soft Muted Gray -->
+    <color name="label_color">#6D5D6E</color>
+
+    <!-- Button - Muted Rose/Slate -->
+    <color name="button_color">#6D5D6E</color>
+
+    <!-- Card background -->
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
